@@ -1,0 +1,176 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+
+  height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:linear-gradient(
+    135deg,
+    #141e30,
+    #243b55,
+    #4b6cb7,
+    #182848
+  );
+
+  overflow:hidden;
+}
+
+/* SkillCraft Logo */
+
+.logo{
+
+  position:absolute;
+
+  top:20px;
+
+  left:25px;
+
+  color:#f59e0b;
+
+  font-size:30px;
+
+  font-weight:bold;
+
+  letter-spacing:1px;
+}
+
+/* Stopwatch Box */
+
+.container{
+
+  width:420px;
+
+  padding:45px;
+
+  border-radius:20px;
+
+  text-align:center;
+
+  color:white;
+
+  background:rgba(255,255,255,0.1);
+
+  backdrop-filter:blur(15px);
+
+  border:1px solid rgba(255,255,255,0.2);
+
+  box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* Heading */
+
+.container h1{
+
+  font-size:45px;
+
+  margin-bottom:25px;
+}
+
+/* Display */
+
+#display{
+
+  font-size:60px;
+
+  font-weight:bold;
+
+  margin-bottom:35px;
+
+  text-shadow:0 0 10px rgba(255,255,255,0.5);
+}
+
+/* Buttons */
+
+.buttons button{
+
+  padding:12px 24px;
+
+  margin:10px;
+
+  border:none;
+
+  border-radius:30px;
+
+  font-size:18px;
+
+  font-weight:bold;
+
+  cursor:pointer;
+
+  transition:0.3s ease;
+}
+
+/* Start Button */
+
+.start{
+
+  background:#22c55e;
+
+  color:white;
+}
+
+/* Pause Button */
+
+.pause{
+
+  background:#eab308;
+
+  color:black;
+}
+
+/* Reset Button */
+
+.reset{
+
+  background:#ef4444;
+
+  color:white;
+}
+
+/* Hover Effects */
+
+.buttons button:hover{
+
+  transform:translateY(-5px) scale(1.05);
+
+  box-shadow:0 0 20px rgba(255,255,255,0.4);
+}
+
+/* Responsive */
+
+@media(max-width:500px){
+
+  .container{
+
+    width:90%;
+
+    padding:30px;
+  }
+
+  #display{
+
+    font-size:42px;
+  }
+
+  .buttons button{
+
+    padding:10px 18px;
+
+    margin:8px;
+  }
+
+  .container h1{
+
+    font-size:35px;
+  }
+
+}
